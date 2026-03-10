@@ -1,0 +1,7 @@
+#students list
+students=['Cecilia','Brenda','Sambulo','Menelisi','Musa','Thabo','mehluli','Bheki','Mandisa','Munya','Ayola','Thembi','Fadzai','Nkosi','Lungile','Clayton','Simphiwe','Fadzai','Bandile','Maqhawe']
+Name = input("what is your name? \n")
+if Name in students:
+    print("your are number" + str(students.index(Name)) + "on the list.")
+else:
+    print("you are not part of the list")    
